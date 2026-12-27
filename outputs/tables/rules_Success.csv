@@ -1,0 +1,8 @@
+antecedents,support,confidence,lift
+"Clicks=High, High score",0.217,0.801,1.366
+Clicks=High,0.249,0.749,1.278
+"Clicks=High, No quiz use",0.053,0.746,1.272
+High score,0.422,0.719,1.226
+"Clicks=Medium, High score",0.149,0.699,1.193
+"High score, No quiz use",0.109,0.677,1.156
+Clicks=Medium,0.202,0.605,1.032

@@ -1,0 +1,4 @@
+cluster,total_clicks,active_days,materials_used,days_since_active,submitted_count,missing_count,avg_score,has_score,fail,students
+0,82.59,5.19,11.75,46.14,0.38,1.55,60.37,0.31,0.92,2302
+1,321.93,19.42,28.51,5.1,1.78,0.12,71.7,0.87,0.41,12942
+2,1316.29,47.51,70.74,1.1,2.1,0.04,81.32,1.0,0.23,5829

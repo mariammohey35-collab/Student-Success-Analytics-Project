@@ -1,0 +1,6 @@
+column,Q1,Q3,IQR_outliers,z_outliers
+total_clicks,155.0,759.0,1396,392
+materials_used,18.0,53.0,548,216
+forum_clicks,11.0,172.0,1668,360
+quiz_clicks,0.0,97.0,1820,363
+content_clicks,7.0,177.5,1830,393
